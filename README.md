@@ -1,4 +1,4 @@
-# 嗨，我是 zishuo 👋
+# 嗨，我是 Mori 👋
 
 计算机专业在读。平时遇到点小麻烦，就顺手写个工具解决掉；
 看到好玩的接口，也想接一下试试。
@@ -22,7 +22,7 @@
 
 ## 随手写的站
 
-[zishuo-site.pages.dev](https://zishuo-site.pages.dev) —— 几个点开就能玩的小页面。
+[mori-lab.pages.dev](https://mori-lab.pages.dev) —— 几个点开就能玩的小页面。
 
 ## 平时在折腾
 
