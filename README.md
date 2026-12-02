@@ -8,6 +8,10 @@
 
 ## 放出来的小玩意
 
+### 🧠 [mori-brain](https://github.com/www123221/mori-brain)
+多 AI 共用的极简共享记忆中枢：一条时间线，每个 AI 一个写入口令；
+网页只读，手机点个链接就能记一条。纯标准库，常驻约 10 MB。
+
 ### 🛰 [hakimi-monitor](https://github.com/www123221/hakimi-monitor)
 给自建 LLM 中转站做的小监控：定时探活，把错误日志翻译成人话；
 客户端报错的时候，顺手在末尾附一行中文解释。
